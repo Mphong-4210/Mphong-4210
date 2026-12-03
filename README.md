@@ -1,8 +1,29 @@
-<!-- <img align="left" width="400" src="https://github.githubassets.com/images/modules/profile/profile-first-repo.svg" /> -->
-<img align="right" width="64" src="[https://github.com/TienNHM.png](https://www.facebook.com/photo?fbid=1427364515807891&set=a.111272297417126)" />
-<!-- <img align="right" width="64" src="https://img.icons8.com/color/48/vietnam-circular.png" /> -->
+# Hi, I'm Phong! 👋
 
-<h2 align="center">Hi 👋, I'm PhongPM</h2>
-<p align="center">
-  <h3 align="center">A student from Vietnam 🇻🇳 </h3>
-</p>
+### 🇻🇳 Student Developer | AI & Machine Learning Enthusiast
+
+I'm a student from Vietnam interested in Artificial Intelligence, Machine Learning, and Natural Language Processing.
+
+Currently exploring deep learning and developing solutions for low-resource languages.
+
+### 🚀 Featured Project
+
+**[VietTrans](https://github.com/Mphong-4210/VietTrans)**
+
+A deep learning-based machine translation system for Black Thai (Tai Dam) and Vietnamese.
+
+- Built on Meta's NLLB-200.
+- Fine-tuned using LoRA.
+- Focused on low-resource language processing.
+- Aiming to support linguistic and cultural preservation.
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** C++, Python, Java
+- **AI/ML:** PyTorch, Hugging Face Transformers
+- **Tools:** Git, GitHub, Kaggle
+
+### 📫 Connect with me
+
+- GitHub: [@Mphong-4210](https://github.com/Mphong-4210)
+- Facebook: [@PhongPhamManh](https://www.facebook.com/manhphong2010/)
